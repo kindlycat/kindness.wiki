@@ -72,3 +72,82 @@ Add a widget to the given scroll layout.
 
 ##### :reset()
 Reset relative layout. This removes all widgets from the layout.
+
+
+
+# Animation
+This is experimental feature, so use it carefully.
+#### kindness.animation.animate(obj, to, args)
+**obj**: it can be _clien_, _wibox_, or other table.
+
+**to**: table with **obj**'s args and final values for them.
+
+**args**:
+* **method**: name of functions that express how slow/fast the interpolation happens. For valid values see https://github.com/kikito/tween.lua#easing-functions. More about this functions: http://easings.net/.
+* **duration**: int, means how much the change will take until it's finished.
+* **timeout**: timeout between animation steps. It's good idea to set it around 1/60.
+* **dt**: time spend from previous step. Normally it's should be equal to _timeout_.
+* **onupdate**: function, execute every step of animation.
+* **after_func**: function, execute at the end of animation.
+
+Other functions is a useful shortcuts for **kindness.animation.animate** function.  
+
+#### kindness.animation.fadeOut(obj, args)
+For other args see **kindness.animation.animate**.
+
+**args**:
+* **opacity**: opacity final value. (_default: 0_)
+* **after_func**: by default set visibility to false and return opacity to 1.
+
+#### kindness.animation.fadeIn(obj, args)
+For other args see **kindness.animation.animate**.
+
+**args**:
+* **opacity**: opacity final value. (_default: 1_)
+
+#### kindness.animation.move(obj, args)
+For other args see **kindness.animation.animate**.
+
+**args**:
+* **x**: x final value. (_default: obj.x_)
+* **y**: y final value. (_default: obj.y_)
+
+#### kindness.animation.resize(obj, args)
+For other args see **kindness.animation.animate**.
+
+**args**:
+* **width**: width final value. (_default: obj.width_)
+* **height**: height final value. (_default: obj.height_)
+* **x**: x final value. (_default: obj.x_)
+* **y**: y final value. (_default: obj.y_)
+* **dir**: resize **to** direction. Direction point will be static. Available values: tl, t, tr, l, c, r, bl, b, br. (_default: 'tl'_)
+* **relative**: bool, use kindness.layout.relative to prevent resize content inside wibox. (_default: false_)
+
+
+#### kindness.animation.slideOut(obj, args)
+For other args see **kindness.animation.animate**, and **kindness.animation.resize**.
+
+**args**:
+* **after_func**: by default set visibility to false and return original wibox geometry.
+
+
+#### kindness.animation.slideIn(obj, args)
+For other args see **kindness.animation.animate**, and **kindness.animation.resize**.
+
+**args**:
+* **dir**: resize **from** direction. Direction point will be static. Available values: tl, t, tr, l, c, r, bl, b, br. (_default: 'tl'_)
+
+
+#### kindness.animation.moveOut(obj, args)
+For other args see **kindness.animation.animate**, and **kindness.animation.move**.
+
+**args**:
+* **dir**: move **to** direction. Available values: tl, t, tr, l, c, r, bl, b, br. (_default: l or r, which is neares_)
+* **after_func**: by default set visibility to false and return wibox to original coordinates.
+
+
+#### kindness.animation.moveIn(obj, args)
+For other args see **kindness.animation.animate**, and **kindness.animation.move**.
+
+**args**:
+* **dir**: move **from** direction. Available values: tl, t, tr, l, c, r, bl, b, br. (_default: l or r, which is neares_)
