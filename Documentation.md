@@ -17,9 +17,13 @@
 * pointer_color: pointer color. (_default: "#dddddd"_)
 * bar_line_width: bar width. (_default: 2_)
 * pointer_radius: pointer radius. (_default: 5_)
+* min: minimal value (_default: 0_)
+* max: maximum value (_default: 100_)
+* step: change value by step (_default: 1_)
+* snap: snap pointer to step (_default: false_)
 
 ##### :set_value(val, silent)**
-* val: int, set value. (0-100)
+* val: int, set value.
 * silent: bool, don't execute **fn**. (_default: false_)
 
 ##### :get_value()**
