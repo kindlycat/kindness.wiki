@@ -21,6 +21,8 @@
 * max: maximum value (_default: 100_)
 * step: change value by step (_default: 1_)
 * snap: snap pointer to step (_default: false_)
+* pointer: image for custom pointer (_default: nil_)
+* mode: set how to draw slider: **stop**, **stop_position**, **over**, **over_margin** (_default: 'stop'_)
 
 ##### :set_value(val, silent)**
 * val: int, set value.
