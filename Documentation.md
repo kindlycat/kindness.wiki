@@ -38,10 +38,13 @@ Also you can dynamically change **args** with functions: **set_vertical**, **set
 
 # Scroll layout
 This layout can scroll content inside.
-#### kindness.layout.scroll.vertical()
+#### kindness.layout.scroll.vertical(args)
 Create vertical scroll layout
-#### kindness.layout.scroll.horizontal()
+#### kindness.layout.scroll.horizontal(args)
 Create horizontal scroll layout
+
+**args**:
+* *scrollbar*: boolean, draw scrollbar. (_default: false_)
 
 ##### :add(widget)
 Add a widget to the given scroll layout.
