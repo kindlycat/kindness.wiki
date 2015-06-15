@@ -47,7 +47,7 @@ Create horizontal scroll layout
 * **scrollbar**: boolean, draw scrollbar. (_default: false_)
 * **scrollbar_hover**: boolean, show/hide scrollbar when mouse enter/leave. (_default: false_)
 * **scrollbar_ontop**: boolean, draw scrollbar on widgets instead of occupy space. (_default: false_)
-* **custom_pointer**: boolean, draw scrollbar slider widget with custom poiter. (_default: true_)
+* **custom_pointer**: boolean, draw scrollbar slider widget with custom pointer. (_default: true_)
 
 For other scrollbar args see **kindness.widget.slider**.
 
