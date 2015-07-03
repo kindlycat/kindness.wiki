@@ -4,9 +4,9 @@
 * [Animation](#animation)
 
 # Slider widget
-#### kindness.widget.slider(fn, args)
+#### kindness.widget.slider(move, args)
 
-**fn**: function, called when value updated. (_default: nil_)
+**move**: function, called when value updated. (_default: nil_)
 
 **args**: table of arguments:
 * vertical: bool, set the slider to draw vertically. (_default: false_)
@@ -23,10 +23,14 @@
 * snap: snap pointer to step (_default: false_)
 * pointer: image for custom pointer (_default: nil_)
 * mode: set how to draw slider: **stop**, **stop_position**, **over**, **over_margin** (_default: 'stop'_)
+* initial: initial value, should be between min and max (_default: **min**_)
+* before: function, called before update position by mouse (_default: nil_)
+* after: function, called after dragging (_default: nil_)
+* cursor: string, name of cursor which will be used when dragging (_default: "fleur"_)
 
 ##### :set_value(val, silent)**
 * val: int, set value.
-* silent: bool, don't execute **fn**. (_default: false_)
+* silent: bool, don't execute **move**. (_default: false_)
 
 ##### :get_value()**
 Return current value. (0-100)
