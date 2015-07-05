@@ -55,8 +55,10 @@ Create horizontal scroll layout
 
 For other scrollbar args see **kindness.widget.slider**.
 
-##### :add(widget)
+##### :add(widget, position)
 Add a widget to the given scroll layout.
+* **widget**: widget to add
+* **position**: integer, position for widget, 1 for place to begin, by default place to end of layout.
 
 ##### :reset()
 Reset a scroll layout. This removes all widgets from the layout.
