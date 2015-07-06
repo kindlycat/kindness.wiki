@@ -15,6 +15,7 @@
 * draggable: bool, change value, when move mouse with pressed button. (_default: true_)
 * with_pointer: bool, draw pointer. (_default: true_)
 * pointer_color: pointer color. (_default: "#dddddd"_)
+* pointer_color_active: pointer color while dragging. (_default: nil_)
 * bar_line_width: bar width. (_default: 2_)
 * pointer_radius: pointer radius. (_default: 5_)
 * min: minimal value (_default: 0_)
