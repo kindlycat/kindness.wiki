@@ -28,6 +28,7 @@
 * before: function, called before update position by mouse (_default: nil_)
 * after: function, called after dragging (_default: nil_)
 * cursor: string, name of cursor which will be used when dragging (_default: "fleur"_)
+* disabled: boolean, disable slider (_default: false_)
 
 ##### :set_value(val, silent)**
 * val: int, set value.
